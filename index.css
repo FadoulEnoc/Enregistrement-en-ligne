@@ -1,0 +1,93 @@
+/* Importation d'une police moderne */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center; /* Centrer le titre et le texte */
+}
+
+h2 {
+    margin-top: 0;
+    color: #333;
+    font-weight: 600;
+}
+
+p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 400;
+}
+
+.input-group input, 
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif; /* Pour que le texte tapé ait la même police */
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus, 
+.input-group textarea:focus {
+    outline: none;
+    border-color: #25D366; /* Couleur WhatsApp au focus */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #25D366; /* Vert WhatsApp */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+button:hover {
+    background-color: #128C7E;
+    transform: translateY(-2px); /* Petit effet de levée */
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Personnalisation de la police des alertes SweetAlert */
+.swal2-popup {
+    font-family: 'Poppins', sans-serif !important;
+}
