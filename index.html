@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <div class="container">
+        <form id="contactForm" class="contact-form">
+            <h2>Envoyer un message</h2>
+            <p>Remplissez le formulaire ci-dessous pour nous contacter.</p>
+            
+            <div id="statusMessage"></div>
+
+            <div class="input-group">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" placeholder="Jean Dupont" required>
+            </div>
+            <div class="input-group">
+                <label for="telephone">Contact Whatsapp</label>
+                <input type="text" id="telephone" name="telephone" placeholder="+229 01 xx xx xx xx" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="email">Adresse Email</label>
+                <input type="email" id="email" name="email" placeholder="jean@exemple.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Votre Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+            </div>
+
+            <button type="submit" id="btnEnvoyer">Envoyer le message</button>
+        </form>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
